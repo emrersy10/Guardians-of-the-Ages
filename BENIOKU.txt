@@ -1,0 +1,22 @@
+ORK AKINI - Android proje dosyasi (v1.0.0)
+
+APK'yi olusturmanin iki yolu var:
+
+YOL 1 - Android Studio (bilgisayarinizda)
+ 1. Android Studio'yu kurun (developer.android.com/studio).
+ 2. Bu klasoru acin: File > Open > OrkAkini klasoru.
+ 3. Gradle senkronizasyonunun bitmesini bekleyin (ilk seferde internetten indirme yapar).
+ 4. Menu: Build > Build App Bundle(s) / APK(s) > Build APK(s).
+ 5. APK su klasorde olusur: app/build/outputs/apk/debug/app-debug.apk
+ 6. Dosyayi telefona atin ve acin ("Bilinmeyen kaynaklardan yukleme" izni istenir).
+
+YOL 2 - GitHub ile (bilgisayara bir sey kurmadan)
+ 1. github.com'da yeni bir depo (repository) olusturun.
+ 2. Bu klasordeki tum dosyalari depoya yukleyin (.github klasoru dahil).
+ 3. Depoda "Actions" sekmesine gidin; "APK Olustur" islemi otomatik calisir (yaklasik 5 dk).
+ 4. Islem bitince sayfanin altindaki "Artifacts" bolumunden OrkAkini-apk dosyasini indirin.
+
+Oyunu guncellemek icin: app/src/main/assets/index.html dosyasini yeni surumle degistirin
+ve app/build.gradle icindeki versionCode degerini 1 artirin.
+
+Google Play'e yuklemek icin imzali bir surum (Build > Generate Signed Bundle) gerekir.
